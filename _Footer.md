@@ -8,5 +8,5 @@ Sensor System
 * [tms_ss_vicon](tms_ss_vicon)
 
 ROS-TMS Developer
-* [Style Guideline](style_guide)
+* [Style Guideline](style_guideline)
 * [Development environment](development-environment)
