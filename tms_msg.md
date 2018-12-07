@@ -1,4 +1,4 @@
-# tms_msg : Message and service files
+# tms_msg : Message and service files (under construction) 
 
 ## * tms_msg_db 4 messages, 17 services
     * msg
