@@ -9,4 +9,3 @@ Sensor System
 
 ROS-TMS Developer
 * [Style Guideline](style_guideline)
-* [Development environment](development-environment)
