@@ -6,7 +6,7 @@
 
 ## install pymongo2.6.3
 ```sh
-  sudo apt-get install python-pip
+  sudo apt-get install python3-pip
   python3 -m pip install pymongo==2.6.3
 ```
 ## tms_db_manager package
