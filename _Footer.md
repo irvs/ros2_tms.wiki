@@ -1,7 +1,7 @@
 Database
 * [tms_db](tms_db)
 
-Messages of ROS-TMS
+Messages of ROS2-TMS
 * [tms_msg](tms_msg)
 
 Sensor System
