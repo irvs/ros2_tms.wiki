@@ -1,6 +1,6 @@
 # **ROS2-TMS**
 
-* This is a software platform for a service robot system in an informationally structured environment. This system integrates various types of data gathered by distributed sensors, stores them to an on-line database, plans proper service tasks by a service robot, and executes planned robot motion on ROS2 Bouncy.
+* This is a software platform for a service robot system in an informationally structured environment on ROS2 Bouncy. This system integrates various types of data gathered by distributed sensors, stores them to an on-line database, plans proper service tasks by a service robot, and executes planned robot motion.
 
 # Reference information
 
