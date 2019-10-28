@@ -2,7 +2,7 @@
 This package could deal with whs1 heartbeat sensor.
 tms_ss_whs1 node could save the data in ROS2-TMS database.
 
-ROS2 version : https://github.com/irvs/ros2_tms/tree/feature_user_request/tms_ss/tms_ss_whs1_project
+ROS2 current version : https://github.com/irvs/ros2_tms/tree/feature_user_request/tms_ss/tms_ss_whs1_project
 
 ROS1 original version : https://github.com/irvs/ros_tms/tree/develop/tms_ss/tms_ss_whs1
 
