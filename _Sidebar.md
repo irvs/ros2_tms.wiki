@@ -4,6 +4,9 @@ ROS-TMS
 Database
 * [tms_db](tms_db)
 
+Robot Controller
+* [tms_rc_double](tms_rc_double)
+
 Messages of ROS2-TMS
 * [tms_msg](tms_msg)
 
