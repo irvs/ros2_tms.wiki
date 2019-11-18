@@ -1,5 +1,5 @@
 ## Setting
-Double
+tms_rc_double
 * Set the IP address of the ROS2-TMS Server(double_control.cpp) as same as IP of the application(Doublerobotics)
 
 
@@ -19,6 +19,7 @@ Double
 ```ros2 run tms_rc_double convert_twist2vector3.py```
 
 * Run double
-* Double
+
+ Double
 ```ros2 run tms_rc_double double_node.py```
 
