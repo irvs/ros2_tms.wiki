@@ -20,6 +20,6 @@ tms_rc_double
 
 * Run double
 
- Double
+
 ```ros2 run tms_rc_double double_node.py```
 
