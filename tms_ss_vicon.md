@@ -5,9 +5,7 @@ Vicon_stream,the node of tms_ss_vicon, is streaming from the data received by Vi
 
 ## Requirements
 * ROS2-TMS PC (Ubuntu18.04)
-* Windows PC (for whs1_client.exe)
-    * whs1 USB receiver
-* whs1 heartbeat sensor
+* Windows PC connected with Vicon
 
 ## Setting 
 1. (VICON PC)Run vicontracker or Nexus, and setting IPv4 address and port number in the file of vicon_stream as same as window PC
