@@ -16,9 +16,4 @@
 
 * pymongo 2.6.3
 
-* opencv 3.2.0
-
-* pcl_ros
-
-* ARIA 2.9.1 (http://robots.mobilerobots.com/wiki/ARIA)
 
