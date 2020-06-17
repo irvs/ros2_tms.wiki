@@ -6,11 +6,16 @@ Wiki page : https://github.com/irvs/ros2_tms/wiki/ROS2-TMS
 
 # Version Information
 
-•	Date : 2020.06.17 (since 2019.2.14 ROS2-TMS / since 2012.5.1 ROS-TMS / since 2005.11.1 TMS)
-•	Url : https://index.ros.org/doc/ros2/Installation/Dashing/
-•	Ubuntu 18.04 LTS 64BIT
-•	ROS2 Dashing Diademata
-•	mongodb 2.6
-•	pymongo 3.5.1
+* Date : 2020.06.17 (since 2019.2.14 ROS2-TMS / since 2012.5.1 ROS-TMS / since 2005.11.1 TMS)  
+  
+* Url : https://index.ros.org/doc/ros2/Installation/Dashing/     
+
+* Ubuntu 18.04 LTS 64BIT  
+
+* ROS2 Dashing Diademata  
+
+* mongodb 2.6  
+
+* pymongo 3.5.1    
 
 
