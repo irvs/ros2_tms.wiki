@@ -14,7 +14,7 @@ Wiki page : https://github.com/irvs/ros2_tms/wiki/ROS2-TMS
 
 * ROS2 Dashing Diademata  
 
-* mongodb 2.6  
+* mongodb 4.0  
 
 * pymongo 3.5.1    
 
