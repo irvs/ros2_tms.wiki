@@ -7,8 +7,6 @@
 
 * Wiki : https://github.com/irvs/ros2_tms/wiki
 
-* dependency software :
-
 * Ubuntu 18.04 LTS 64BIT
 
 * ROS2 Dashing Diademata
