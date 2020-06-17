@@ -10,7 +10,7 @@
 
 * Ubuntu 18.04 LTS 64BIT
 
-* ROS2 Bouncy
+* ROS2 Dashing Diademata
 
 * mongodb 4.0.3
 
