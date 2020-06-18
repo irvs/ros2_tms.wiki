@@ -1,6 +1,6 @@
 ROS-TMS
 * [Introduction](home)
-* [Installation](Installatioin)
+* [Installation](Installation)
 
 Database
 * [tms_db](tms_db)
