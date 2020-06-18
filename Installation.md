@@ -27,7 +27,7 @@ allas ros2env='cd ~/ros2_dashing && colcon build --symlink-install'
 ```
 <br>
 
-# 3. ROS2-TMS 
+# 3. Install ROS2-TMS 
 <br>
 
 ## 3.1 Install git 
