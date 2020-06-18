@@ -7,8 +7,8 @@ Database
 
 Robot Controller
 * [tms_rc_double](tms_rc_double)
-* [tms_rc_double](tms_rc_double3)
-* [tms_rc_double](tms_rc_smartpal)
+* [tms_rc_double3](tms_rc_double3)
+* [tms_rc_smartpal](tms_rc_smartpal)
 
 Messages of ROS2-TMS
 * [tms_msg](tms_msg)
