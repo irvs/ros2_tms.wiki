@@ -1,4 +1,4 @@
-# tms_rc_double
+# Tms_rc_double
 
 This package is for move Double2 (Double robotic Co.) on ROS2. 
 
