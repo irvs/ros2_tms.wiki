@@ -37,7 +37,7 @@ sudo apt-get install git
 
 
 
-## 3.2 Git default setting
+### 3.2 Git default setting
 
 ```sh
 git config --global user.name  YOUR_NAME
@@ -48,7 +48,7 @@ git config --global --list
 ```
 
 
-## 3.3 Pull ROS2-TMS pkg
+### 3.3 Pull ROS2-TMS pkg
 
 
 ```sh
