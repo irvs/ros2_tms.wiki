@@ -1,8 +1,8 @@
 # Task Scheduler
 
-## how to run
+## How to run
 
-## 1. run tms_db
+## 1. Run tms_db
 
 ```sh
 ros2 launch tms_db_manager tms_db_manager.launch.py
