@@ -56,8 +56,13 @@ mkdir -p ~/ros2_dashing/src
 cd ~/ros2_dashing/src/
 git clone　https://github.com/irvs/ros2_tms.git
 ```
+### 3.3 Install related packages for ROS2_TMS
 
+3.3.1. Omniorb 4.2.3
+https://sourceforge.net/projects/omniorb/files/omniORBpy/omniORBpy-4.2.3/
 
+3.3.2. Moveit_msg for ROS2
+https://github.com/ros-planning/moveit_msgs/tree/ros2
 
 ## 4. Build ROS2-TMS pkg
 
