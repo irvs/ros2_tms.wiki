@@ -42,24 +42,37 @@ ros2 service call /smartpal_server1 tms_msg_rc/srv/TurtlebotControl "{unit : x, 
 
 x : 1 (default) 
 
-
+y : 
 |y|content|
 |----|---|
-|1|테스트2|
-|1|테스트2|
-|1|테스트2|
-|1|테스트2|
-|1|테스트2|
-|1|테스트2|
-|1|테스트2|
-|테스트1|테스트2|
-|테스트1|테스트2|
+|0|vehicleClearAlarm|
+|1|vehicleSetPower|
+|2|vehicleSetServo|
+|3|vehiclePause|
+|4|vehicleResume|
+|6|vehicleStop|
+|7|vehicleGetState|
+|8|vehicleGetPos|
+|9|vehicleSetPos|
+|10|vehicleSetVel|
+|11|vehicleSetAcc|
+|15|vehicleMoveLinearAbs+vehicleGetState|
+|16|vehicleMoveLinearRel+vehicleGetState|
+|17|vehicleMoveCruiseAbs|
+|18|vehicleMoveCruiseRel|
+|19|vehicleMoveContinuousRel|
+|20|vehicleMoveContinuousRel|
+|25|vehicleSetJogTimeout|
+|26|vehicleMoveJog|
 
 
-y : 0 ( vehicleClearAlarm),
- 1(vehicleSetPower), 2(vehicleSetServo), 3(vehiclePause), 4(vehicleResume), 6(vehicleStop), 7(vehicleGetState), 8(vehicleGetPos), 9(vehicleSetPos), 10(vehicleSetVel), 11(,vehicleSetAcc), 15(vehicleMoveLinearAbs+vehicleGetState), 16(vehicleMoveLinearRel+vehicleGetState), 17(vehicleMoveCruiseAbs), 18(vehicleMoveCruiseRel), 19(vehicleMoveContinuousRel), 20(vehicleMoveContinuousRel), 25(vehicleSetJogTimeout), 26(vehicleMoveJog)
-(if only y = 7, 8, 9, 10, 11, 15, 16, 17, 18) 
+** In case of y = 7, 8, 9, 10, 11, 15, 16, 17, 18) **
 z: { 𝜃(1), 𝜃(2), 𝜃(3) }
-𝜃(1) : angular movement (set in radians) 
-𝜃(2) : motion of straight line 
-𝜃(3) : acceleration
+
+|z|content|
+|----|---|
+|𝜃(1)|angular movement (set in radians) |
+|𝜃(2)|motion of straight line|
+|𝜃(3)|acceleration|
+
+
