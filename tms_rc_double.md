@@ -2,7 +2,7 @@
 
 This package is for move Double2 (Double robotic Co.) on ROS2. 
 
-## Setting
+## How to run
 
 * Set the IP address of the ROS2-TMS Server(double_control.cpp) as same as IP of the application(Doublerobotics)
 
