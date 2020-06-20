@@ -6,7 +6,7 @@ This is developed as a package of smartpal for using ROS2_TMS. ROS2 Dashing Diad
 
 ## How to run
 
-### Access Smartpal's PC 
+### 1. Access Smartpal's PC 
 
 (Warning) Please make sure of 53V voltage power supply on Smartpal.
 
@@ -20,12 +20,15 @@ ssh (Smartpal PC's user name)@(Smartpal PC's IP address)
 <br>
 
 
-### On the Smartpal's PC
+### 2. On the Smartpal's PC
 
 ```sh
 (terminal 1)
 ./start_omniNames
+```
 
+
+```sh
 (terminal 2)
 ros2 run tms_rc_smartpal_control smartpal5_control
 
