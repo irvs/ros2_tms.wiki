@@ -37,10 +37,13 @@ ros2 run tms_rc_smartpal_control smartpal5_control
 ros2 service call /smartpal_server1 tms_msg_rc/srv/TurtlebotControl "{unit : x, cmd: y, arg: z}"
 
 ```
+***
 
 * x,y,z can be optionally chosen, depending on what you want to move
 
 x : 1 (default) 
+
+***
 
 y : 
 |y|content|
@@ -66,7 +69,10 @@ y :
 |26|vehicleMoveJog|
 
 
+***
+
 ** In case of y = 7, 8, 9, 10, 11, 15, 16, 17, 18) **
+
 z: { 𝜃(1), 𝜃(2), 𝜃(3) }
 
 |z|content|
