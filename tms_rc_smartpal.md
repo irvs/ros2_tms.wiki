@@ -1,6 +1,6 @@
 # TMS_RC_Smartpal
 
-This is developed as a package of smartpal for using ROS2_TMS. ROS2 Dashing Diademata package is not involved omni_4.1 and Moveit_msg. Before you Install this package, the writer highly recommends to make sure to install those packages. Regarding installation of those, please check a section of "Installation" in ROS2_TMS wiki.
+This is developed as a package of smartpal for using ROS2_TMS. Official installation of ROS2 Dashing Diademata is not involved omni_4.1 and Moveit_msg. Before you Install this package, the writer highly recommends to make sure to install those packages. Regarding installation of those, please check a section of "Installation" in ROS2_TMS wiki.
 
 <br>
 
