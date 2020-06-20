@@ -12,7 +12,6 @@
 ## tms_db_manager package
 
 ```sh  
-  ros2 launch tms_db_manager tms_db_manager.launch 
   ros2 run tms_db_manager tms_db_writer.py
   ros2 run tms_db_manager tms_db_reader.py
   ros2 run tms_db_manager tms_db_publisher.py
