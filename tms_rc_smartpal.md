@@ -1,4 +1,4 @@
-# TMS_RC_Smartpal
+# Tms_rc_smartpal
 
 This is developed as a package of smartpal for using ROS2_TMS, which is distinguished with two control part, Ros2 service and Sp5(hardware drive developed by Yasukawa electronic Co.) as below. As packages that is needed in tms_rc_smartpal, omniorb 4.2 and Moveit_msg is not included in official installation of ROS2 Dashing Diademata. Therefore, before you Install this package, the writer highly recommends to make sure to install those packages. Regarding installation of those, please check a section of "Installation" in ROS2_TMS wiki.
 
