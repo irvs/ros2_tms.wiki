@@ -23,12 +23,13 @@ ssh (Smartpal PC's user name)@(Smartpal PC's IP address)
 ### On the Smartpal's PC
 
 ```sh
-
+(terminal 1)
 ./start_omniNames
 
+(terminal 2)
 ros2 run tms_rc_smartpal_control smartpal5_control
 
- ros2 service call /smartpal_server1 tms_msg_rc/srv/TurtlebotControl "{unit: x, cmd: y}"
+ros2 service call /smartpal_server1 tms_msg_rc/srv/TurtlebotControl "{unit: x, cmd: y}"
 
 ```
 
