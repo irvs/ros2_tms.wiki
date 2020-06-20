@@ -1,13 +1,13 @@
-# 1. Install Ubuntu 18,04 LTS 64BIT
+## 1. Install Ubuntu 18,04 LTS 64BIT
 
 Wiki page URL  : https://releases.ubuntu.com/18.04/
 
 
-# 2. Install ROS2 Dashing Diademata
-## 2.1. Install ROS2<p>
+## 2. Install ROS2 Dashing Diademata
+### 2.1. Install ROS2<p>
 Wiki page URL : https://index.ros.org/doc/ros2/Installation/Dashing/
 
-## 2.2. Set the .bashrc file for ROS2 and ROS2-TMS  
+### 2.2. Set the .bashrc file for ROS2 and ROS2-TMS  
 
 ```sh
 gedit ~/.bashrc
@@ -25,10 +25,10 @@ allas ros2env='cd ~/ros2_dashing && colcon build --symlink-install'
 ```
 
 
-# 3. Install ROS2-TMS 
+## 3. Install ROS2-TMS 
 
 
-## 3.1 Install git 
+### 3.1 Install git 
 
 
 ```sh
@@ -59,7 +59,7 @@ git clone　https://github.com/irvs/ros2_tms.git
 
 
 
-# 4. Build ROS2-TMS pkg
+## 4. Build ROS2-TMS pkg
 
 
 ```sh
