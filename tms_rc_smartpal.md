@@ -4,7 +4,7 @@ This is developed as a package of smartpal for using ROS2_TMS. ROS2 Dashing Diad
 
 <br>
 
-
+## How to run
 
 ### Access Smartpal's PC 
 
@@ -20,7 +20,7 @@ ssh (Smartpal PC's user name)@(Smartpal PC's IP address)
 <br>
 
 
-## On the Smartpal's PC
+### On the Smartpal's PC
 
 ```sh
 
