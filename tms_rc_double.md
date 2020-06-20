@@ -7,25 +7,34 @@ This package is for move Double2 (Double robotic Co.) on ROS2.
 * Set the IP address of the ROS2-TMS Server(double_control.cpp) as same as IP of the application(Doublerobotics)
 
 
-* Setting
-* Vicon
+### 1. Run Vicon 
 
 ```ros2 run tms_ss_vicon vicon_stream```
 
-* tf_node
+### 2. Run TMS_DB
 
-```ros2 run tf_node tf_node```
+Run Tms_db_reader and Tms_db_Writer
 
-* tms_rc_bot
-
-```ros2 launch tms_rc_bot navigation2.launch.py```
-
-* Twist2vector3
-
-```ros2 run tms_rc_double convert_twist2vector3.py```
-
-* Run double
+```sh
+ros2 run tms_db_manager tms_db_reader
+ros2 run tms_db_manager tms_db_writer
+```
 
 
-```ros2 run tms_rc_double double_node.py```
+### 3. Twist2vector3
 
+```sh 
+ros2 run tms_rc_double convert_twist2vector3.py
+```
+
+### 4. Run double
+
+```sh
+ros2 run tms_rc_double double_node.py
+```
+
+### 5. Run Navigation 
+
+```sh
+ros2 launch tms_rc_bot navigation2.launch.py
+```
