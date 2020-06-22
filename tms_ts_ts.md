@@ -14,16 +14,11 @@ $ ros2 launch tms_ts_launch tms_ts_action.launch.py
 
 ### launch
 
-* tms_ur_text_recognizer_project
-Convert japanese text to task call.
+*
 
-* tms_ts_task_manager_project
-Convert task call to subtask_node call. 
+|name|content|
+|----|------|
+|tms_ur_text_recognizer_project|subscribe a text and publish task|
+|tms_ts_task_manager_project|subscribe task and publish subtask_node|
+|tms_ts_subtask_project|subscribe subtask_node and publish actual|
 
-* tms_ts_subtask_project
-Convert subtask_node call to actual method.
-
-### depreceated projects
-
-* tms_ts_ts_project
-(depreceated).
