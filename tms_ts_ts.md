@@ -18,5 +18,5 @@ $ ros2 launch tms_ts_launch tms_ts_action.launch.py
 |----|------|
 |tms_ur_text_recognizer_project|subscribe a text and publish task|
 |tms_ts_task_manager_project|subscribe task and publish subtask_node|
-|tms_ts_subtask_project|subscribe subtask_node and publish actual|
+|tms_ts_subtask_project|subscribe subtask_node and order physical action|
 
