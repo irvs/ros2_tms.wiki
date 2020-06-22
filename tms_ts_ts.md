@@ -14,8 +14,6 @@ $ ros2 launch tms_ts_launch tms_ts_action.launch.py
 
 ### launch
 
-*
-
 |name|content|
 |----|------|
 |tms_ur_text_recognizer_project|subscribe a text and publish task|
