@@ -41,7 +41,7 @@ ros2 service call /smartpal_server1 tms_msg_rc/srv/TurtlebotControl "{unit : x, 
 
 * x,y,z can be optionally chosen, depending on what you want to move
 
-x : 1 (default) 
+x : 1 (vehicle), 2(arm)
 
 ***
 
