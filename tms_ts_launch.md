@@ -1,4 +1,5 @@
 # Task Scheduler
+Task scheduler(TMS_TS) executes service tasks by combining various subtasks which are divided into separate tasks.
 
 ## How to run
 
