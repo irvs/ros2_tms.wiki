@@ -6,7 +6,7 @@ Database
 * [tms_db](tms_db)
 
 Task Scheduler
-* [tms_ts_ts](tms_ts_ts)
+* [tms_ts_launch](tms_ts_launch)
 
 Robot Controller
 * [tms_rc_double](tms_rc_double)
