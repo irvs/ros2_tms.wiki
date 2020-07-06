@@ -8,6 +8,7 @@ Database
 Task Scheduler
 * [tms_ts_launch](tms_ts_launch)
 * [tms_ts_subtask](tms_ts_subtask)
+* [tms_ts_manager](tms_ts_manager)
 
 Robot Controller
 * [tms_rc_double](tms_rc_double)
