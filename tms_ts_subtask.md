@@ -18,7 +18,7 @@ Set ros2-tms id to the return value. Note that you also have to save the subtask
 
 Describe the specific process.
 
-### init_argument() -> dict [optional]
+### [optional] init_argument() -> dict
 
 ## subtask_nodes.py
 [source code](https://github.com/irvs/ros2_tms/blob/master/tms_ts/tms_ts_subtask_project/tms_ts_subtask/subtask_nodes.py)
