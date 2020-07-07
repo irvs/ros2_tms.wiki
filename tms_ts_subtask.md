@@ -6,19 +6,31 @@ SubtaskNodeBase in [subtask_node_base.py](https://github.com/irvs/ros2_tms/blob/
 
 There are abstract methods as follows. IF you want to add a subtask, create a new class that extends SubtaskNodeBase and override the abstract method.
 
-### node_name() -> str
+### node_name(self) -> str
 
 Set the name of this subtask-node.
 
-### id() -> int
+### id(self) -> int
 
 Set ros2-tms id to the return value. Note that you also have to save the subtask and its ros2-tms ID in the tms_db(mongoDB).
 
-### service_callback(request, response) -> response
+### service_callback(self, request, response, goal_handle) -> response
 
 Describe the specific process.
 
-### [optional] init_argument() -> dict
+IF your subtask-process is successful, please set response.message to "Success",
+otherwise, set it to "Abort" if the process fails.
+
+And return response.
+
+### [optional] init_argument(self) -> dict
+
+IF your subtask requires an argument, please override it.
+Return a dictionary with key as the task's argument and value as the default value.
+
+### [optional] cancel_service_callback(self)
+
+Callback that occurs when a subtask is canceled.
 
 ## subtask_nodes.py
 [source code](https://github.com/irvs/ros2_tms/blob/master/tms_ts/tms_ts_subtask_project/tms_ts_subtask/subtask_nodes.py)
@@ -54,5 +66,3 @@ This script contains 2 SubtaskNode to control BigSensorBox roomlights.
 | --- | --- | --- | --- |
 | 9200 | subtask_roomlight_on | None |  Turn on the light. |
 | 9201 | subtask_roomlight_off | None | Turn off the light. |
-
-
