@@ -36,14 +36,14 @@ This script contains the various SubtaskNode of tms_rc_bed. (cf. tms_rc_bed)
 
 | ros2-tms ID | name | description |
 | --- | --- | --- |
-| 9100 | subtask_bed_link_up | |
-| 9101 | subtask_bed_link_down | |
-| 9102 | subtask_bed_head_up | |
-| 9103 | subtask_bed_head_down | |
-| 9104 | subtask_bed_foot_up | |
-| 9105 | subtask_bed_foot_down | |
-| 9106 | subtask_bed_height_up | |
-| 9107 | subtask_bed_height_down | |
+| 9100 | subtask_bed_link_up | put the bed in the upright position.|
+| 9101 | subtask_bed_link_down | put the bed down. |
+| 9102 | subtask_bed_head_up | raise the top half of the bed. |
+| 9103 | subtask_bed_head_down | lower the top half of the bed. |
+| 9104 | subtask_bed_foot_up | raise the bottom half of the bed. |
+| 9105 | subtask_bed_foot_down | lower the bottom half of the bed. |
+| 9106 | subtask_bed_height_up | raise the height of the bed. |
+| 9107 | subtask_bed_height_down | lower the height of the bed.  |
 
 ## subtask_nodes_roomlight.py
 This script contains 2 SubtaskNode to control BigSensorBox roomlights.
