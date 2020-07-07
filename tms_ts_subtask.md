@@ -23,36 +23,36 @@ Describe the specific process.
 ## subtask_nodes.py
 [source code](https://github.com/irvs/ros2_tms/blob/master/tms_ts/tms_ts_subtask_project/tms_ts_subtask/subtask_nodes.py)
 
-| ros2-tms ID | name | description |
-| --- | --- | --- |
-| 9001 | subtask_move | navigate Double2(cf. [tms_rc_double](https://github.com/irvs/ros2_tms/tree/master/tms_rc/tms_rc_double_project)) to Position[x,y], Orientation[x,y,z,w] |
-| 9300 | subtask_speaker_announce | announce (announce) on speaker(cf. [tms_ur_speaker](https://github.com/irvs/ros2_tms/tree/master/tms_ur/tms_ur_speaker_project)) |
-| 9900 | subtask_wait | wait for (wait_sec) seconds. |
+| ros2-tms ID | name | args | description |
+| --- | --- | --- | --- |
+| 9001 | subtask_move | | navigate Double2(cf. [tms_rc_double](https://github.com/irvs/ros2_tms/tree/master/tms_rc/tms_rc_double_project)) to Position[x,y], Orientation[x,y,z,w] |
+| 9300 | subtask_speaker_announce | | announce (announce) on speaker(cf. [tms_ur_speaker](https://github.com/irvs/ros2_tms/tree/master/tms_ur/tms_ur_speaker_project)) |
+| 9900 | subtask_wait | | wait for (wait_sec) seconds. |
 
 ## subtask_nodes_bed.py
 This script contains the various SubtaskNode of tms_rc_bed. (cf. tms_rc_bed)
 
 [source code](https://github.com/irvs/ros2_tms/blob/master/tms_ts/tms_ts_subtask_project/tms_ts_subtask/subtask_nodes_bed.py)
 
-| ros2-tms ID | name | description |
-| --- | --- | --- |
-| 9100 | subtask_bed_link_up | put the bed in the upright position.|
-| 9101 | subtask_bed_link_down | put the bed down. |
-| 9102 | subtask_bed_head_up | raise the top half of the bed. |
-| 9103 | subtask_bed_head_down | lower the top half of the bed. |
-| 9104 | subtask_bed_foot_up | raise the bottom half of the bed. |
-| 9105 | subtask_bed_foot_down | lower the bottom half of the bed. |
-| 9106 | subtask_bed_height_up | raise the height of the bed. |
-| 9107 | subtask_bed_height_down | lower the height of the bed.  |
+| ros2-tms ID | name | args | description |
+| --- | --- | --- | --- |
+| 9100 | subtask_bed_link_up | |  put the bed in the upright position.|
+| 9101 | subtask_bed_link_down | |  put the bed down. |
+| 9102 | subtask_bed_head_up | | raise the top half of the bed. |
+| 9103 | subtask_bed_head_down | | lower the top half of the bed. |
+| 9104 | subtask_bed_foot_up | | raise the bottom half of the bed. |
+| 9105 | subtask_bed_foot_down | | lower the bottom half of the bed. |
+| 9106 | subtask_bed_height_up | | raise the height of the bed. |
+| 9107 | subtask_bed_height_down | | lower the height of the bed.  |
 
 ## subtask_nodes_roomlight.py
 This script contains 2 SubtaskNode to control BigSensorBox roomlights.
 
 [source code](https://github.com/irvs/ros2_tms/blob/master/tms_ts/tms_ts_subtask_project/tms_ts_subtask/subtask_nodes_roomlight.py)
 
-| ros2-tms ID | name | description |
-| --- | --- | --- |
-| 9200 | subtask_roomlight_on | Turn on the light. |
-| 9201 | subtask_roomlight_off | Turn off the light. |
+| ros2-tms ID | name | args | description |
+| --- | --- | --- | --- |
+| 9200 | subtask_roomlight_on | |  Turn on the light. |
+| 9201 | subtask_roomlight_off | | Turn off the light. |
 
 
