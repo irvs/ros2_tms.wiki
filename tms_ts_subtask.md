@@ -25,9 +25,9 @@ Describe the specific process.
 
 | ros2-tms ID | name | description |
 | --- | --- | --- |
-| 9001 | subtask_move | |
-| 9300 | subtask_speaker_announce | |
-| 9900 | subtask_wait | |
+| 9001 | subtask_move | navigate Double2(cf. [tms_rc_double](https://github.com/irvs/ros2_tms/tree/master/tms_rc/tms_rc_double_project)) to Position[x,y], Orientation[x,y,z,w] |
+| 9300 | subtask_speaker_announce | announce (announce) on speaker(cf. [tms_ur_speaker](https://github.com/irvs/ros2_tms/tree/master/tms_ur/tms_ur_speaker_project)) |
+| 9900 | subtask_wait | wait for (wait_sec) seconds. |
 
 ## subtask_nodes_bed.py
 This script contains the various SubtaskNode of tms_rc_bed. (cf. tms_rc_bed)
