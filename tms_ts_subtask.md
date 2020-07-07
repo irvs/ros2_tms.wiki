@@ -18,7 +18,7 @@ Set ros2-tms id to the return value. Note that you also have to save the subtask
 
 Describe the specific process.
 
-Subtask argument is included in request(dict). (e.g. request["position"] -> [123.4,234.5] on subtask_move)
+Subtask argument is included in request(dict). (e.g. request["position"] -> [123.4, 234.5, 0.0] on subtask_move)
 
 IF your subtask-process is successful, please set response.message to "Success",
 otherwise, set it to "Abort" if the process fails.
