@@ -4,7 +4,7 @@ This module contains various subtasks.
 ## Base Class
 SubtaskNodeBase in [subtask_node_base.py](https://github.com/irvs/ros2_tms/blob/master/tms_ts/tms_ts_subtask_project/tms_ts_subtask/subtask_node_base.py)
 
-There are abstract methods as follows. IF you want to add a subtask, create a new class that extends SubtaskNodeBase and override the abstract method.
+There are abstract methods as follows. If you want to add a subtask, create a new class that extends SubtaskNodeBase and override the abstract method.
 
 ### node_name(self) -> str
 
@@ -20,14 +20,14 @@ Describe the specific process.
 
 Subtask argument is included in request(dict). (e.g. request["position"] -> [123.4, 234.5, 0.0] on subtask_move)
 
-IF your subtask-process is successful, please set response.message to "Success",
+If your subtask-process is successful, please set response.message to "Success",
 otherwise, set it to "Abort" if the process fails.
 
 And return response.
 
 ### [optional] init_argument(self) -> dict
 
-IF your subtask requires an argument, please override it.
+If your subtask requires an argument, please override it.
 Return a dictionary with key as the task's argument and value as the default value.
 
 ### [optional] cancel_service_callback(self)
