@@ -4,7 +4,7 @@ ROS2-TMS is an IoRT(Internet of Robotic Things) multi-platform in TMS(Town Manag
 
 Wiki page : https://github.com/irvs/ros2_tms/wiki/ROS2-TMS
 
-ROS2-TMS is being developed as a part of "**MyIoT**" project supported by the Cabinet Office (CAO), Cross-ministerial Strategic Innovation Promotion Program (**SIP**), “An intelligent knowledge processing infrastructure, integrating physical and virtual domains” (funding agency: NEDO).
+ROS2-TMS is being developed as a part of "**MyIoT**" project supported by the Cabinet Office (CAO), **Cross-ministerial Strategic Innovation Promotion Program (SIP)**, “An intelligent knowledge processing infrastructure, integrating physical and virtual domains” (funding agency: NEDO).
 
 # Version Information
 
