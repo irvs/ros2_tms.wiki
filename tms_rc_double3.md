@@ -1,5 +1,5 @@
 # Tms_rc_double3
-## Double 3 controller by ROS/ROS2 using SDK and WebRTC
+## Double 3 controller for ROS/ROS2 using SDK and WebRTC
 
 This code is for controlling Double 3 by ROS/ROS2 using [rosbridge_suite](http://wiki.ros.org/rosbridge_suite) or [ros2-web-bridge](https://github.com/RobotWebTools/ros2-web-bridge), [Double 3](https://www.doublerobotics.com) SDK, and the native WebRTC implementation.
 
